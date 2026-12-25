@@ -24,7 +24,7 @@ On Windows, use the standalone application bundled in each model's release ZIP. 
 
 ```sh
 python -m pip install -r requirements.txt
-python tools/converter_app.py
+python hub/tools/converter_app.py
 ```
 
 The command-line converter also accepts a Cart Studio export directly:
@@ -43,7 +43,7 @@ python tools/build_preview.py
 python tools/test_preview.py --core path/to/mgba_libretro.dll
 python tools/test_motion.py --core path/to/mgba_libretro.dll
 python tests/test_boot_entry.py
-python tests/test_converter.py
+python hub/tests/test_converter.py
 python hub/tools/generate_special_shells.py
 python tools/test_frontend_host.py --tcc path/to/tcc
 python tools/test_text_alignment.py --tcc path/to/tcc
