@@ -68,7 +68,7 @@ def main():
     def shot(name):e.frame.save(work/name)
     assert result(0)==0x534d3131 and result(5)==0,(result(0),result(4),result(5))
     checks=result(4);open_menu();shot('menu-dark.png')
-    font=(ROOT/'assets/slot/ds-font.bin').read_bytes()
+    font=(ROOT/'hub/assets/slot/ds-font.bin').read_bytes()
     def text_mask(text,x,y):
         nonlocal checks
         image=e.frame.convert('RGB')

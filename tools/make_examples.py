@@ -3,7 +3,9 @@ from pathlib import Path
 import io,sys,zipfile,json
 from PIL import Image,ImageDraw,ImageFont
 sys.path.insert(0,str(Path(__file__).parent))
-from convert_labels import ROOT,ASSETS,convert
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'hub/tools'))
+from convert_labels import ASSETS,convert
+ROOT=Path(__file__).resolve().parents[1]
 samples=ROOT/'examples';samples.mkdir(exist_ok=True)
 font=ImageFont.truetype(str(ASSETS/'label.ttf'),90)
 smallfont=ImageFont.truetype(str(ASSETS/'DejaVuSansMono.ttf'),24)

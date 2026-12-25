@@ -1,5 +1,7 @@
 # Repository workflow
 
+- This repo holds the GBA menus. `hub/` is the submodule Amoleo-OS (converters, shared help text and menu font): change those there, then update the submodule here.
+
 - Use local Git and GitHub CLI for commits, pushes, repository checks and release uploads. Do not use browser or computer-control automation for GitHub work.
 - Keep installation ZIPs minimal: `SD_CARD` (including an empty `USERNAME.TXT`), `Label Converter.exe`, `THEME_STUDIO/Theme Studio.exe`, and `README.txt`. The Pro ZIP also keeps its `RESTORE` folder. Keep generated previews and demo artwork out of Git and release assets; retain artwork required by the kernel and converter.
 - Keep the end-user README focused on installation, artwork and controls. Put development instructions in `docs/BUILD.md`.

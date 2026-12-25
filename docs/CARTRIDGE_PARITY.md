@@ -61,7 +61,7 @@ Pro Tilt stays disabled for GB/GBC launches following Satoru's upstream save-cor
 
 ROMs, artwork and the username file can move between cards without conversion. Both frontends use the same BMP validation, cartridge dimensions, artwork paths, custom-theme format and navigation timing. GB/GBC game compatibility can differ between emulator versions.
 
-Native save paths, emulator containers, states, RTC data and settings are cartridge-specific. They are deliberately not redirected or automatically synchronised. See [manual save transfers](MOVING_CARDS.md).
+Native save paths, emulator containers, states, RTC data and settings are cartridge-specific. They are deliberately not redirected or automatically synchronised. See [manual save transfers](https://github.com/ValadAmoleo/Amoleo-OS/blob/main/docs/MOVING_CARDS.md).
 
 ## Release checks
 

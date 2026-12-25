@@ -22,8 +22,8 @@ def main():
     DIST=args.output_dir.resolve()
     DIST.mkdir(parents=True,exist_ok=True)
     builds=json.loads((ROOT/'build-report.json').read_text(encoding='utf-8'))
-    app=json.loads((ROOT/'app/build.json').read_text(encoding='utf-8'))
-    converter=(ROOT/'app'/app['file']).read_bytes()
+    app=json.loads((ROOT/'hub/app/build.json').read_text(encoding='utf-8'))
+    converter=(ROOT/'hub/app'/app['file']).read_bytes()
     assert hashlib.sha256(converter).hexdigest()==app['sha256']
     theme_app=json.loads((ROOT/'app/theme-build.json').read_text(encoding='utf-8'))
     assert theme_app['version']==VERSION and theme_app['firmware_bundled'] is False

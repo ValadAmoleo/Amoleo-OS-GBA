@@ -3,7 +3,9 @@ from pathlib import Path
 import sys,re
 from PIL import Image,ImageDraw,ImageFont
 sys.path.insert(0,str(Path(__file__).parent))
-from convert_labels import ASSETS,ROOT,PLATFORMS,Shell,compose,DEFAULTS
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'hub/tools'))
+from convert_labels import ASSETS,PLATFORMS,Shell,compose,DEFAULTS
+ROOT=Path(__file__).resolve().parents[1]
 from slot_sources import source_stock
 from theme_model import make_slot_layers,parse_colour,decode_pixels,BLACK,WHITE
 

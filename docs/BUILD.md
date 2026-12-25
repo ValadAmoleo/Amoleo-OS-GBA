@@ -30,10 +30,10 @@ python tools/converter_app.py
 The command-line converter also accepts a Cart Studio export directly:
 
 ```sh
-python tools/convert_labels.py --help
+python hub/tools/convert_labels.py --help
 ```
 
-`tools/build_converter_app.py` uses PyInstaller to bundle the Windows application, its Python/Tk/Pillow runtime, artwork and licences. Its `--help` documents optional bundler and Tcl paths. No Python installation is required by users of the frozen executable.
+`hub/tools/build_converter_app.py` uses PyInstaller to bundle the Windows application, its Python/Tk/Pillow runtime, artwork and licences. Its `--help` documents optional bundler and Tcl paths. No Python installation is required by users of the frozen executable.
 
 ## Preview and checks
 
@@ -44,7 +44,7 @@ python tools/test_preview.py --core path/to/mgba_libretro.dll
 python tools/test_motion.py --core path/to/mgba_libretro.dll
 python tests/test_boot_entry.py
 python tests/test_converter.py
-python tools/generate_special_shells.py
+python hub/tools/generate_special_shells.py
 python tools/test_frontend_host.py --tcc path/to/tcc
 python tools/test_text_alignment.py --tcc path/to/tcc
 python tools/test_navigation.py --tcc path/to/tcc
@@ -63,7 +63,7 @@ The Windows host harness uses TinyCC and a disposable mock SD card. The preview 
 
 ## Artwork sources and packaging
 
-`tools/generate_assets.py` regenerates reduced built-in artwork. `tools/make_examples.py` regenerates fictional examples and preview labels. These use Pillow. Regenerating the original simple mould masks also requires the build-only `resvg-py` dependency and `tools/generate_simple_moulds.py`; the resulting masks are already supplied.
+`tools/generate_assets.py` regenerates reduced built-in artwork. `tools/make_examples.py` regenerates fictional examples and preview labels. These use Pillow. Regenerating the original simple mould masks also requires the build-only `resvg-py` dependency and `hub/tools/generate_simple_moulds.py`; the resulting masks are already supplied.
 
 `tools/package.py` verifies the kernel, converter and Theme Studio hashes before writing the installation ZIPs under `dist/`. Each contains `SD_CARD`, `Label Converter.exe`, `THEME_STUDIO/Theme Studio.exe` and `README.txt`. The Pro ZIP also includes its `RESTORE` folder. Generated demo artwork and emulator captures are local test output and are not committed or packaged.
 

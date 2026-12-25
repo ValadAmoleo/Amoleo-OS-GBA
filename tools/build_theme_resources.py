@@ -2,6 +2,7 @@
 from pathlib import Path
 import argparse,ctypes as C,json,re,sys,shutil
 from PIL import Image
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'hub/tools'))
 from convert_labels import compose,Shell,ASSETS
 from theme_model import encode_pixels
 from slot_sources import source_stock
