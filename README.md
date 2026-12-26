@@ -1,6 +1,8 @@
 # Amoleo · OS for Game Boy Advance
 
 > **Origins.** Amoleo · OS began as a fork of [slot. advance](https://github.com/FrankieT19/slot-advance) by [frankiet19](https://github.com/FrankieT19), and much of it remains their work. slot. advance is itself a port of [slot.](https://github.com/slot-cfw/slot) to the Game Boy Advance. Full credit is due to both projects.
+>
+> **An experiment and a learning project.** This is a personal project of mine for trying out ideas and learning. You are welcome to use and fork it, but for most users I recommend [slot. advance](https://github.com/FrankieT19/slot-advance) on the Omega DE and EverDrive GBA Pro, and [Krikzz's official OS](https://krikzz.com) on the GBA Mini / X5.
 
 The Amoleo · OS menus for the EZ-FLASH Omega Definitive Edition, EverDrive GBA Pro and EverDrive GBA Mini / X5.
 
@@ -15,6 +17,10 @@ python tools/build.py --target omega-de --devkitpro C:/devkitPro
 ```
 
 `hub/` is the main repository, for the art converters and the files the menus share. In an existing clone, run `git submodule update --init`. See the [build instructions](docs/BUILD.md).
+
+## Licence and trade marks
+
+"Amoleo" and "Amoleo OS" identify my own projects, published at [www.amoleo.com](https://www.amoleo.com), and are not covered by the code's licence. See [Licence and trade marks](https://github.com/ValadAmoleo/Amoleo-OS#licence-and-trade-marks).
 
 ## Credits
 
